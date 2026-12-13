@@ -1,0 +1,12 @@
+[build]
+  command = "mkdir -p public functions && cp index.html public/ && cp mail.mjs functions/"
+  publish = "public"
+  functions = "functions"
+[build.environment]
+  NODE_VERSION = "22"
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Referrer-Policy = "no-referrer"
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
